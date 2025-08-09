@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapple</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f0f4f8;
+      color: #333;
+    }
+    header {
+      background: #0077cc;
+      padding: 15px 20px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #0077cc;
+    }
+    .banner {
+      background: url('https://images.pexels.com/photos/264905/pexels-photo-264905.jpeg') no-repeat center;
+      background-size: cover;
+      height: 200px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      text-shadow: 1px 1px 4px #000;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav a {
+        margin-left: 0;
+        margin-right: 15px;
+      }
+      .banner {
+        font-size: 22px;
+        height: 150px;
+      }
+    }
+    .fade-in {
+      opacity: 0;
+      animation: fadeInEffect 1.5s forwards;
+    }
+    @keyframes fadeInEffect {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mapple</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="banner fade-in">
+      BOM DIA BOA TARDE OU BOA NOITE
+    </section>
+    <section id="sobre" class="fade-in">
+      <h2>Sobre Mim</h2>
+      <p>Meu nome é Leonardo, tenho 15 anos e estou no primeiro ano do ensino médio.</p>
+      <img src="https://static.wikia.nocookie.net/dragonball/images/9/94/Goku_Super_Saiyan_Blue_1.png" alt="Goku" style="width:200px; margin-top:15px;" />
+    </section>
+    <section id="contato" class="fade-in">
+      <h2>Contato</h2>
+      <p>Você pode me contatar em breve!</p>
+    </section>
+  </main>
+</body>
+</html>
